@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruitment Intelligence Platform - Standalone</title>
+    <meta name="description" content="AI-powered recruitment intelligence platform">
+    
+    <!-- React and ReactDOM from CDN -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    <!-- Babel Standalone for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        #root {
+            width: 100%;
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        // PASTE THE ENTIRE CONTENTS OF pages/index.js HERE
+        // (The RecruitmentAutomation component code)
+        
+        // Then at the bottom, add:
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<RecruitmentAutomation />);
+    </script>
+    
+    <!-- 
+    INSTRUCTIONS TO USE THIS FILE:
+    
+    1. Copy the entire contents of pages/index.js
+    2. Paste it in the <script type="text/babel"> section above (where it says "PASTE HERE")
+    3. Remove the "export default" line at the very bottom
+    4. Save this file as "recruitment-intelligence.html"
+    5. Double-click to open in any browser
+    6. That's it! No server needed.
+    
+    NOTE: This version works but is slower than the deployed version.
+    For production use, deploy to Vercel instead.
+    -->
+</body>
+</html>
